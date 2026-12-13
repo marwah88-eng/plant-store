@@ -1,17 +1,36 @@
-# plants
+\# Plants Store
 
-A new Flutter project.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+تطبيق جوال مبني باستخدام \*\*Flutter\*\* لعرض وتصفح النباتات وإدارة عناصر المتجر محلياً.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+\## أبرز الميزات
+
+\* عرض قائمة النباتات وتفاصيل كل نبتة بشكل واضح وسهل الاستخدام.
+
+\* إدارة البيانات محلياً عبر قاعدة بيانات \*\*SQLite\*\*.
+
+\* واجهة مستخدم بسيطة ومنظمة تدعم التنقل السلس بين الصفحات.
+
+
+
+\## التقنيات المستخدمة
+
+\* \*\*Framework:\*\* Flutter (Dart)
+
+\* \*\*Local Database:\*\* SQLite
+
+\* \*\*Version Control:\*\* Git \& GitHub
+
+
+
+\## طريقة التشغيل محلياً
+
+1\. ثبّتي الحزم المطلوبة:
+
+&#x20;  ```bash
+
+&#x20;  flutter pub get
+
